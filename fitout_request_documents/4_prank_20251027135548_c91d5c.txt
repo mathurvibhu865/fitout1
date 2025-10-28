@@ -1,0 +1,27 @@
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6IlZjMTE5IiwidGVuYW50X2FsaWFzIjoiY2xpZW50XzI0IiwiaWF0IjoxNzU3MzEwNjYzLCJleHAiOjE3NTczMTQyNjMsInR5cGUiOiJhY2Nlc3MiLCJwZXJtaXNzaW9ucyI6e30sImNsaWVudF91c2VybmFtZSI6IlZjMTE5IiwiY2xpZW50X2lkIjoyNH0.1MZTyy4zpr7C8jrjd1LgPgz83x_vCfcEXstNYVMgFKs
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6IlZjMTE5IiwidGVuYW50X2FsaWFzIjoiY2xpZW50XzI0IiwiaWF0IjoxNzU3MzEwODAyLCJleHAiOjE3NTczMTQ0MDIsInR5cGUiOiJhY2Nlc3MiLCJwZXJtaXNzaW9ucyI6e30sImNsaWVudF91c2VybmFtZSI6IlZjMTE5IiwiY2xpZW50X2lkIjoyNH0.qXgil5jBSKQBRQuERkORcfP1HXobqTTcUBhduLDfdWE
+
+
+uploaded_by = User.objects.create_user(username='vasii', password='gAAAAABopWWAn1-XrcWdHbdhGOOWXo_JIScQWaAm4CN6GNDF8WGdGkrdLCVnzu5WUGoT_NeIWwXX4IemhdF47MDHPQcsvdrUaA==')
+
+
+uploaded_for = User.objects.create_user(username='vc119', password='gAAAAABovZEgZzjcqvHBHbDsx_e0tbShBtVYE2lKaQ80WWCnaZxZQ_seWsLe7T_XmSHCD5XGsHg_95LIhMyn5Z4i2HPSrsl11A==')
+
+
+print("uploaded_by id:", uploaded_by.id)
+print("uploaded_for id:", uploaded_for.id)
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6IlZpYmhfYWkiLCJ0ZW5hbnRfYWxpYXMiOiJjbGllbnRfMjUiLCJpYXQiOjE3NTczOTcwMjEsImV4cCI6MTc1NzQwMDYyMSwidHlwZSI6ImFjY2VzcyIsInBlcm1pc3Npb25zIjp7fSwiY2xpZW50X3VzZXJuYW1lIjoiVmliaF9haSIsImNsaWVudF9pZCI6MjV9.mo_PDBsKUiZZltU5UVSyR9qtGlb83phYUx9iJejzmGg
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6IlZpYmhfYWkiLCJ0ZW5hbnRfYWxpYXMiOiJjbGllbnRfMjUiLCJpYXQiOjE3NTc0OTc0MzIsImV4cCI6MTc1NzUwMTAzMiwidHlwZSI6ImFjY2VzcyIsInBlcm1pc3Npb25zIjp7fSwiY2xpZW50X3VzZXJuYW1lIjoiVmliaF9haSIsImNsaWVudF9pZCI6MjV9.AO6p-2KIpK4OmPap9Pj2Mv03o3ZYMUOvqMObyor0tU8
+
+
+
+"alias": "client_27",
+        "client_username": "vdd1",
+        "client_id": 27,
+        "user_id": 1,
+        "username": "vdd1"	
